@@ -1,0 +1,5 @@
+[project]
+name = "ideogram-4-6-dev-desktop"
+version = "4.6.0"
+requires-python = ">=3.11"
+description = "Desktop ComfyUI and quantization planner for Ideogram 4.6 Dev"

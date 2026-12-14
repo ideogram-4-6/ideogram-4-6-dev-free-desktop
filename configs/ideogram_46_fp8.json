@@ -1,0 +1,8 @@
+{
+  "model_repo": "ideogram-ai/Ideogram-4.6-dev",
+  "architecture": "flow-matching-9.3b",
+  "precision": "fp8_e4m3fn",
+  "comfyui_core_pr": 18322,
+  "default_steps": 24,
+  "supports_multi_reference": true
+}
